@@ -746,8 +746,8 @@ _isl :: Íslenska_
 
 _inh :: Ingush / ГӀалгӀай мотт_
 
-* [PaydaDosh](https://paydadosh.ru) - Ingush–Russian dictionary and language platform: dictionary, corpus with Russian translations, word forms, spell-checker, phrasebook and digitized books.
-* [paydadosh-mcp](https://github.com/paydadosh/paydadosh-mcp) - Open read-only MCP server of the PaydaDosh Ingush–Russian dictionary: lookup, inflection tables, corpus examples and text checks for AI assistants (endpoint https://mcp.paydadosh.ru/mcp).
+* [ingush-frequency](https://github.com/paydadosh/ingush-frequency) - Ingush lemma frequency list (27,774 words, per-genre frequencies) built from a corpus of Ingush texts; CC BY 4.0, DOI [10.5281/zenodo.24512115](https://doi.org/10.5281/zenodo.24512115).
+* [paydadosh-mcp](https://github.com/paydadosh/paydadosh-mcp) - MCP server (MIT) that lets AI assistants look up Ingush words, inflection tables and corpus examples and check their own Ingush text instead of inventing forms; the backend API is documented with a minimal example backend, so it can be run for another language.
 
 ### Inuktitut
 
