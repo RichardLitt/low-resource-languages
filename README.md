@@ -72,6 +72,7 @@ If you're interested in discussing the list in some offline capacity, get in tou
   - [Hindi](#hindi)
   - [Høgnorsk](#h%C3%B8gnorsk)
   - [Icelandic](#icelandic)
+  - [Ingush](#ingush)
   - [Inuktitut](#inuktitut)
   - [Irish](#irish)
   - [Kinyarwanda](#kinyarwanda)
@@ -740,6 +741,13 @@ _nno :: Høgnorsk_
 _isl :: Íslenska_
 
 * [IceNLP](https://github.com/hrafnl/icenlp) - IceNLP is an open source Natural Language Processing (NLP) toolkit for analyzing and processing Icelandic text. The toolkit is implemented in Java.
+
+### Ingush
+
+_inh :: Ingush / ГӀалгӀай мотт_
+
+* [ingush-frequency](https://github.com/paydadosh/ingush-frequency) - Ingush lemma frequency list (27,774 words, per-genre frequencies) built from a corpus of Ingush texts; CC BY 4.0, DOI [10.5281/zenodo.24512115](https://doi.org/10.5281/zenodo.24512115).
+* [paydadosh-mcp](https://github.com/paydadosh/paydadosh-mcp) - MCP server (MIT) that lets AI assistants look up Ingush words, inflection tables and corpus examples and check their own Ingush text instead of inventing forms; the backend API is documented with a minimal example backend, so it can be run for another language.
 
 ### Inuktitut
 
