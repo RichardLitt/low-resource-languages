@@ -240,6 +240,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [NIST 2008 Open Machine Translation Evalutation](https://catalog.ldc.upenn.edu/LDC2010T21)
 * [NLTK](https://github.com/nltk/nltk) - *Python* Natural Language Tool Kit. NLTK Source http://www.nltk.org/.
 * [node-panlex](https://github.com/longnow/node-panlex) - node.js client for PanLex.
+* [noisy_parallel_data_alignment](https://github.com/ruoyuxie/noisy_parallel_data_alignment) - Word alignment toolkit extending awesome-align with OCR noise simulation and structural biasing for endangered and low-resource languages (EACL 2023 Findings).
 * [norma](https://github.com/comphist/norma) - A tool for automatic spelling normalization.
 * [nplm](https://github.com/moses-smt/nplm) - Fork of https://nlg.isi.edu/software/nplm/ with some efficiency tweaks and adaptation for use in mosesdecoder.
 * [octothorpe](https://github.com/FieldDB/octothorpe) - CouchDB-powered wiki thing.
