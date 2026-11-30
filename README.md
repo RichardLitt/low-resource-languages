@@ -202,6 +202,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [icu-dotnet](https://github.com/sillsdev/icu-dotnet) - C# wrapper for ICU4C.
 * [icu4c](https://github.com/sillsdev/icu4c) - Mirror of svn project at http://source.icu-project.org/repos/icu/icu/. The FieldWorks branch has some FieldWorks specific enhancements.
 * [iLanguage](https://github.com/iLanguage/iLanguage) - A semi-unsupervised language independent morphological analyzer useful for stemming unknown language text, or getting a rough estimate of possible parses for morphemes in a word. Input: a corpus. Uses compression, maximum entropy and fieldlinguistics.
+* [interpretable_dialect_classifier](https://github.com/ruoyuxie/interpretable_dialect_classifier) - Extracts distinguishing lexical features across dialects (Mandarin, Italian, Low Saxon) via interpretable dialect classifiers (NAACL 2024).
 * [ipa-help](https://github.com/sillsdev/ipa-help) - IPA Helps.
 * [itweets-geodata](https://github.com/kscanne/itweets-geodata) - Geodata from Indigenous Tweets.
 * [jQuery.IME](https://github.com/wikimedia/jquery.ime) - jQuery Input Method Editor used on Wikipedia
