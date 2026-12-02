@@ -86,6 +86,7 @@ If you're interested in discussing the list in some offline capacity, get in tou
   - [Minderico](#minderico)
   - [Nishnaabe](#nishnaabe)
   - [Oromo](#oromo)
+  - [Pashto](#pashto)
   - [Quechua](#quechua)
   - [Rohingya](#rohingya)
   - [Sami](#sami)
@@ -837,6 +838,12 @@ _oji :: Ojibwe, Oddawa, Chippewa, Anishinaabemowin, ᐊᓂᔑᓈᐯᒧᐎᓐ_
 _orm :: Oromo_
 
 * [HornMorpho](https://github.com/LowResourceLanguages/hltdi-morphology) - morphological analysis and generation of Amharic and Oromo verbs and nouns and Tigrinya verbs.
+
+### Pashto
+
+_pus :: پښتو_
+
+* [Pushto Dictionary](https://pushtodictionary.com/) - Free online Pashto-English-Urdu dictionary (126,232 entries) with Kandahari/Peshawari IPA, morphological inflections, and 29,557 proverbs. A 1,000-word sample dataset is openly licensed CC BY 4.0 ([Hugging Face](https://huggingface.co/datasets/Aziz0346/pushto-dictionary-1000-words), [Zenodo](https://zenodo.org/records/24692597)).
 
 ### Quechua
 
