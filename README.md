@@ -514,6 +514,7 @@ These corpora are useful for working with tools on endangered languages. Monolin
 * [bible-corpus](https://github.com/christos-c/bible-corpus) - A multilingual parallel corpus created from translations of the Bible.
 * [Common Crawl — web-languages](https://github.com/commoncrawl/web-languages) - Crowd-sourced URL lists to steer the Common Crawl crawler toward under-resourced languages.
 * [Common Crawl — web-languages-code](https://github.com/commoncrawl/web-languages-code) - Code and tooling for the Common Crawl web-languages project.
+* [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Open CC BY 4.0 15-language parallel medical taxonomy corpus (DOI [10.5281/zenodo.25181432](https://doi.org/10.5281/zenodo.25181432)) and evidence-based health reference covering Lao (`lo`), Khmer (`km`), Burmese (`my`), and other languages.
 * [OLDI — Open Language Data Initiative](https://oldi.org/languages) - Curated multilingual datasets (FLORES+, OLDI-Seed) covering ~400 language-script combinations for NLP research.
 * [poio-corpus](https://github.com/cidles/poio-corpus) - The Poio Corpus is a freely available collection of language resources for the lesser-used languages. The data is extracted from free sources like Wikipedia, dictionaries, documents, websites and others.
 * [WaxalNLP](https://huggingface.co/datasets/google/WaxalNLP) - Large-scale multilingual speech corpus covering 29 African languages for ASR and TTS research, created by Google.
