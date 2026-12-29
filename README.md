@@ -361,6 +361,7 @@ Looking for resources for code languages? Take a look at [the awesome lists coll
 * [AudioWebService](https://github.com/FieldDB/AudioWebService) - a simple nodejs server which accepts upload of audio and runs it through praat.
 * [AuToBI](https://github.com/AndrewRosenberg/AuToBI) - Automatic prosodic annotation tool written in Java.
 * [BashScriptsForPhonetics](https://github.com/FieldDB/BashScriptsForPhonetics) - (_Fork_ of a dormant project).
+* [Ciada](https://github.com/moglearn/ciada) - Forced aligner for words and phones in 1,000+ languages, with no pronunciation dictionary needed.
 * [CMU Sphinx](https://cmusphinx.github.io/) - Open source toolkit for speech recognition. PocketSphinx, SphinxTrain, Sphinx4, and sphinxbase.
 * [dejavu](https://github.com/worldveil/dejavu) - Audio fingerprinting and recognition in Python.
 * [ELAN](https://web.archive.org/web/20200307094533/https://tla.mpi.nl/tools/tla-tools/elan/) ELAN is a professional tool for the creation of complex annotations on video and audio resources. **[archived]**
